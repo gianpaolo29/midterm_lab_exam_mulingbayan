@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(mkdir -p app/\\\\\\(auth\\\\\\) app/\\\\\\(drawer\\\\\\)/\\\\\\(tabs\\\\\\))",
+      "Bash(rm -f app/modal.tsx app/\\\\\\(tabs\\\\\\)/explore.tsx)",
+      "Bash(rm:*)",
+      "Bash(node -e \"console.log\\(require\\('./package.json'\\).dependencies['@expo/vector-icons']\\)\")"
+    ]
+  }
+}
